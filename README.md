@@ -1,0 +1,2 @@
+# test_otomasyon_odev3
+XML,JSON ve YAML FORMATINDA PERSONEL MODELİ
