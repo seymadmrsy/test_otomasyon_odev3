@@ -1,0 +1,23 @@
+ALAN					VERİ TİPİ 			AÇIKLAMA
+
+id					integer				unique olmalı
+
+ad					string 				Personel adı
+
+soyad					string				Personel soyadı
+
+dogumTarihi				date 				doğum tarihi 
+
+telefon					string				telefon numarası
+
+email					string				email adresi
+
+pozisyon				string				Çalıştığı pozisyon
+	
+depertman				string				çalıştığı depertman
+
+maas					double				Maaşı
+
+iseGirisTarihi				date				İşe giriş tarihi
+
+aktif					Boolean				Çalışıyor mu?						

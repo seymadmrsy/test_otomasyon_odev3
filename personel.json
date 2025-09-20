@@ -1,0 +1,13 @@
+{
+	"employee" :{
+		"id" : 1,
+		"name" : "Şeyma",
+		"surname" : "Demirsoy",
+		"birthDate" : "1996-05-25",
+		"phoneNumber" : "0533 785 6826",
+		"position" : "QA TESTER",
+		"salary" : 35000.00,
+		"hireDate" : "2024-08-19",
+		"isActive" : true 
+		}
+}

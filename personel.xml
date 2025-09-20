@@ -1,0 +1,12 @@
+<employee>
+	<id>1</id>
+	<name>Şeyma</name>
+	<surname>Demirsoy</surname>
+	<birthDate>1996-05-25</birthDate>
+	<phoneNumber>05337856826</phoneNumber>
+	<email>seymadmrsy@gmail.com</email>
+	<position>QA TESTER</position>
+	<salary>35000.00</salary>
+	<hireDate>2024-08-19</hireDate>
+	<isActive>true</isActive>
+</employee>
